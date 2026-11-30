@@ -1,0 +1,1 @@
+{"id":"079b775db302ed11a4f1432184b30750.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.ProductCardTest.addOneProductInCart","name":"При нажатии на кнопку добавления товара, кнопка меняется на 'Remove', счетчик корзины прибавляется +1","status":"passed","testResultsByEnv":{"default":"f395c96089e2cf3ade8736a158cd81b4"}}

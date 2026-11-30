@@ -1,0 +1,1 @@
+{"id":"7e31d6ef4e4874079fe45973b99583e0.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.ProductCardTest.removeProduct","name":"Товар удаляется, кнопка становится 'Add to cart', счетчик исчезает","status":"passed","testResultsByEnv":{"default":"cbe5ae5ef8a9823841e9a4e196b8da62"}}

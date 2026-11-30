@@ -1,0 +1,1 @@
+{"id":"3139f9e607749508d9e9106088b51af4.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.lockedOutUserSeesError","name":"Заблокированный пользователь не может войти и видит ошибку","status":"passed","testResultsByEnv":{"default":"bde7c3f515ef67ee3bd4f692c44bf812"}}
