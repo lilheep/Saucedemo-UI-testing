@@ -17,6 +17,7 @@ public abstract class BaseTest {
         Configuration.browser = "chrome";
         Configuration.browserSize = "1920x1080";
         Configuration.timeout = 6000;
+        Configuration.headless = Boolean.getBoolean("headless") || System.getenv("CI") != null;
 
     }
 
