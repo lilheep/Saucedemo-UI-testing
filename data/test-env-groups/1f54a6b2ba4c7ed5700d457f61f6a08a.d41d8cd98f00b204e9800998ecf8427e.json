@@ -1,1 +1,1 @@
-{"id":"1f54a6b2ba4c7ed5700d457f61f6a08a.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.CartTest.emptyCartHasNoItems","name":"Можно зайти в корзину, если в ней нету товаров","status":"passed","testResultsByEnv":{"default":"bbc3839e2c0b9f29498acc9f8ff36b88"}}
+{"id":"1f54a6b2ba4c7ed5700d457f61f6a08a.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.CartTest.emptyCartHasNoItems","name":"Можно зайти в корзину, если в ней нету товаров","status":"passed","testResultsByEnv":{"default":"6e0c2cd5896ca1bb62cb74483f3457c8"}}

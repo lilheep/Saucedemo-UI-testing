@@ -1,1 +1,1 @@
-{"id":"78590593f90b7f05d58c0476ddf9b97a.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.passwordFieldIsMasked","name":"Поле 'Password' скрывает символы","status":"passed","testResultsByEnv":{"default":"5e6cc8955041b2185c611f32ad5a475e"}}
+{"id":"78590593f90b7f05d58c0476ddf9b97a.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.passwordFieldIsMasked","name":"Поле 'Password' скрывает символы","status":"passed","testResultsByEnv":{"default":"2ae9153fc15416757793cdc9bb1d79ee"}}

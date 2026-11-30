@@ -1,1 +1,1 @@
-{"id":"ebd79a97d394d3c0665eaeee37c8b95a.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.CheckoutTest.userCanCompleteOrder","name":"Пользователь оформляет заказ от корзины до подтверждения","status":"passed","testResultsByEnv":{"default":"0c463b9f804ee03542bb02ec55b09bf9"}}
+{"id":"ebd79a97d394d3c0665eaeee37c8b95a.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.CheckoutTest.userCanCompleteOrder","name":"Пользователь оформляет заказ от корзины до подтверждения","status":"passed","testResultsByEnv":{"default":"83b46885a4f3cc9180ad4e09ce0fc47e"}}

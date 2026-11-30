@@ -1,1 +1,1 @@
-{"id":"f1a91883ed3179b4b765d4f44a79adfe.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.performanceGlitchUserCanLogin","name":"Пользователь с задержкой входа успешно логинится","status":"passed","testResultsByEnv":{"default":"5a98bd11da810ce713d76c8ed83bbe78"}}
+{"id":"f1a91883ed3179b4b765d4f44a79adfe.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.performanceGlitchUserCanLogin","name":"Пользователь с задержкой входа успешно логинится","status":"passed","testResultsByEnv":{"default":"1f5e42f8238415053b5a687f14212feb"}}

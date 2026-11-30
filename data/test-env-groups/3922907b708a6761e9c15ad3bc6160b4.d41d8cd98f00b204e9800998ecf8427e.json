@@ -1,1 +1,1 @@
-{"id":"3922907b708a6761e9c15ad3bc6160b4.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.CheckoutTest.orderReceiptCanBeDownloaded","name":"PDF-счет заказа скачивается","status":"passed","testResultsByEnv":{"default":"bd37eab27fcb7f971876a23bcc14de63"}}
+{"id":"3922907b708a6761e9c15ad3bc6160b4.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.CheckoutTest.orderReceiptCanBeDownloaded","name":"PDF-счет заказа скачивается","status":"passed","testResultsByEnv":{"default":"6684fb092b53560a2644e6c80c0495ef"}}

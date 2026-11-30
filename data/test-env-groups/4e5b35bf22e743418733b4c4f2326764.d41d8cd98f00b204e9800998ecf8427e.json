@@ -1,1 +1,1 @@
-{"id":"4e5b35bf22e743418733b4c4f2326764.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.inventoryIsNotAvailableWithoutLogin","name":"Просмотр товаров недоступен без авторизации","status":"passed","testResultsByEnv":{"default":"c3d9af9778311f65bca736687243650d"}}
+{"id":"4e5b35bf22e743418733b4c4f2326764.d41d8cd98f00b204e9800998ecf8427e","fullName":"tests.LoginTest.inventoryIsNotAvailableWithoutLogin","name":"Просмотр товаров недоступен без авторизации","status":"passed","testResultsByEnv":{"default":"e708b1f6d6ff1395fc0bc2e9727d994c"}}
